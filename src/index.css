@@ -4,18 +4,36 @@
 
 @theme {
   --font-sans: "Plus Jakarta Sans", sans-serif;
-  
-  --color-bg-1: "#0B0D12";
-  --color-bg-2: "#12151C";
-  --color-bg-3: "#191D26";
-  --color-bg-4: "#232838";
 
-  --color-accent-primary:"#FFB454";
-  --color-accent-light:"#FFD9A0";
-  --color-accent-dark:"#8A5C24";
+  --color-bg-1: #0B0D12;
+  --color-bg-2: #12151C;
+  --color-bg-3: #191D26;
+  --color-bg-4: #232838;
 
-  --color-text-primary: "#EDEFF3";
-  --color-text-mute: "#8992A3";
+  --color-accent-primary: #FFB454;
+  --color-accent-light: #FFD9A0;
+  --color-accent-dark: #8A5C24;
 
-  --color-link-text:"#34D399";
+  --color-text-primary: #EDEFF3;
+  --color-text-mute: #8992A3;
+
+  --color-current-primary: #45D8C0;
+  --color-current-soft: #9BEFE0;
+  --color-current-dark: #1F6E60;
+
+  --color-link-text: #34D399;
+
+  --color-priority-low: #6B87FF;
+  --color-priority-med: #FFB454;
+  --color-priority-high: #FB7185;
+}
+
+html,body {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+body{
+  background-color: var(--color-bg-1);
+  overflow-x: hidden;
 }
